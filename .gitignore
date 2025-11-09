@@ -1,0 +1,6 @@
+# Dataset
+USA_Housing.csv
+
+# Python cache files
+__pycache__/
+*.pyc
